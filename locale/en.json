@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Git Bash preset mode",
+    "description": "Adds a \"Git Bash mode\" agent preset that sends commands straight to Git Bash, with no PowerShell layer and no extra escaping, while keeping the Standard mode's file, search, subagent, skill, and MCP capabilities. Change the bash.exe path under Settings → Git Bash mode (or in this plugin's settings page). Select the preset under Settings → Agent presets or make it the new-task default; disabling this bundle removes the preset from the roster without changing sessions that already started."
+  }
+}
