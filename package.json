@@ -1,0 +1,43 @@
+{
+  "name": "@local/dsh-gitbash-preset",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Git Bash 模式：通过 Git Bash 执行命令的 DSH Agent 预设，可设置 bash.exe 路径。",
+  "exports": {
+    ".": "./index.js",
+    "./executor": "./executor.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "executor.js",
+    "shared.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-settings-general",
+        "@deepseek-ai/dsh-client-ui-plugin-manager"
+      ]
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-bash-local": "*",
+    "@deepseek-ai/schemastery": "*"
+  }
+}

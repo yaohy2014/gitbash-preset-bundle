@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Git Bash 预设模式",
+    "description": "在 Agent 预设列表中添加「Git Bash 模式」：命令直接交给 Git Bash 执行，不经过 PowerShell、不额外转义，保留标准模式的文件、检索、子智能体、技能与 MCP 能力。可在 设置 → Git Bash 模式（或本插件页的设置）中修改 bash.exe 路径。在 设置 → Agent 预设 中选择该模式或将其设为新任务默认；关闭此 bundle 后该预设不再出现在列表中，已打开的会话不受影响。"
+  }
+}
